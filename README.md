@@ -1,48 +1,59 @@
+<img src="banner.svg" alt="Xénio Pedro Marcelino · Estudante de Informática e Desenvolvedor Web" width="100%"/>
+
 <div align="center">
 
-<img src="foto.jpg" alt="Xénio Pedro Marcelino" width="160"/>
-
-# Olá, sou o Xénio Pedro Marcelino
-
-**Estudante de Informática · Luanda, Angola**
-
-Estou a aprender a construir aplicações web completas e a criar tecnologia que resolve problemas reais em Angola.
-
-[LinkedIn](https://www.linkedin.com/in/SEU-LINKEDIN) · [Currículo (PDF)](curriculo.pdf) · [Portfólio](https://SEU-USUARIO.github.io)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/xenio-pedro-marcelino-943bb43b0)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-f1b51c?style=for-the-badge&logo=googlechrome&logoColor=13213a)](https://xeniopedromarcelino-spec.github.io/Meu-portifolio/)
+[![Currículo](https://img.shields.io/badge/Curr%C3%ADculo-PDF-c8102e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/xeniopedromarcelino-spec/Meu-portifolio/raw/main/curriculo.pdf)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xeniopedromarcelino@gmail.com)
 
 </div>
 
----
+## 👋 Olá, sou o Xénio
 
-## Sobre mim
+🎓 Estudante de Informática no **IPIL**, curso Técnico de Gestão de Sistemas Informáticos, com defesa final em **2027**.
 
-- Curso Técnico de Gestão de Sistemas Informáticos no IPIL (Instituto Politécnico Industrial de Luanda)
-- A frequentar a 13.ª classe, com defesa final prevista para 2027
-- Gosto de transformar ideias em projectos práticos
+💡 Procuro problemas do dia-a-dia em Angola e transformo-os em aplicações web que ajudam as pessoas.
 
-## Tecnologias
+🌱 Aprendo construindo: cada projecto é uma forma de consolidar programação, bases de dados e desenvolvimento web.
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+## 🚧 A construir agora
+
+| Projecto | O que é | Estado |
+|---|---|---|
+| **BuildPath** | Plataforma de aprendizagem por projectos, para ajudar iniciantes a desenvolver competências tecnológicas com actividades práticas e desafios progressivos | Em desenvolvimento |
+| **Compra e venda de segunda mão** | Plataforma digital para tornar a compra e venda de produtos usados mais segura, aproximando compradores e vendedores e reduzindo burlas | Em desenvolvimento |
+| **Localizador de ATM** | Aplicação para encontrar ATMs dos bancos angolanos (rede Multicaixa), em Luanda | Em ideia |
+
+## 🚀 Projectos feitos
+
+| Repositório | Descrição | Tecnologias |
+|---|---|---|
+| [sistema-fila-refeitorio](https://github.com/xeniopedromarcelino-spec/sistema-fila-refeitorio) | Sistema de fila do refeitório | Angular · PHP |
+| [api-refeitorio](https://github.com/xeniopedromarcelino-spec/api-refeitorio) | Backend em PHP do sistema de fila do refeitório | PHP |
+| [projeto-api-piadas](https://github.com/xeniopedromarcelino-spec/projeto-api-piadas) | Aplicação web que consome uma API de piadas | HTML |
+| [Gera-o-de-piadas](https://github.com/xeniopedromarcelino-spec/Gera-o-de-piadas) | Gerador de piadas com a API do Chuck Norris | API |
+| [Quiz_online](https://github.com/xeniopedromarcelino-spec/Quiz_online) | Aplicação de quiz online | Web |
+
+## 🛠️ Tecnologias e ferramentas
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 
 **A aprender agora:** PHP e JavaScript, para construir aplicações full-stack.
 
-## Projectos
+## 📫 Contacto
 
-Os meus projectos feitos estão fixados logo abaixo deste texto, com o histórico de commits em cada repositório.
+- 📧 [xeniopedromarcelino@gmail.com](mailto:xeniopedromarcelino@gmail.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/xenio-pedro-marcelino-943bb43b0)
+- 🌐 [Portfólio](https://xeniopedromarcelino-spec.github.io/Meu-portifolio/)
 
-**Próximos projectos**
-
-- Localizador de ATM: aplicação para encontrar ATMs dos bancos angolanos (rede Multicaixa)
-- Plataforma de aprendizagem: aprender programação através de projectos práticos, com desafios e progresso
-
-## Currículo
-
-Descarrega o meu currículo actualizado: [curriculo.pdf](curriculo.pdf)
-
-## Contacto
-
-- LinkedIn: [SEU-LINKEDIN](https://www.linkedin.com/in/SEU-LINKEDIN)
-- Email: SEU-EMAIL
+> Aprender, Criar e Inovar.
